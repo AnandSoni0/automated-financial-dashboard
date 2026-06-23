@@ -1,0 +1,11 @@
+# Ignore python cache files
+__pycache__/
+*.pyc
+
+# Ignore local virtual environments
+myenv/
+venv/
+.venv/
+
+# Ignore local generated reports (optional, keep it clean)
+*.xlsx
